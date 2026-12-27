@@ -4,7 +4,7 @@
 
 **[Presentation](DataCo_late_delivery_insights.pptx)** · **[Notebook](DataCo_late_delivery_analysis.html)** · **[Dataset](https://www.kaggle.com/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis)**
 
-This project presents the key factors driving late deliveries, their financial impact, and targeted operational improvements for DataCo Global Supply Chain.
+This project presents key factors driving late deliveries, their financial impact, and targeted operational improvements for DataCo Global Supply Chain.
 
 ## Business context
 
