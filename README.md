@@ -1,6 +1,6 @@
 # Late Delivery at DataCo Global.
 
-![Late delivery at DataCo Global: project cover](assets/cover.png)
+![Late delivery at DataCo Global: project cover](DataCo%20Cover%20Image/cover.png)
 
 **[Presentation](DataCo_Report_Presentation/DataCo_Global_Supply_Chain_Presentation_Report.pdf)** · **[Notebook](DataCo%20Global%20Supply%20Chain%20Analysis.pdf)** · **[Dataset](https://www.kaggle.com/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis)**
 
@@ -32,7 +32,7 @@ This project presents key factors driving late deliveries, their financial impac
 
 ## The key finding
 
-![Promised and actual delivery days by shipping mode](assets/promise_vs_actual.png)
+![Promised and actual delivery days by shipping mode](DataCo%20Cover%20Image/promise_vs_actual.png)
 
 - **First Class:** 1 day promised, 2 days actual, **100% late**
 - **Second Class:** 2 days promised, 4 days actual, **79.8% late**
