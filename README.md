@@ -1,4 +1,4 @@
-# Late Delivery at DataCo Global
+# Late Delivery at DataCo Global.
 
 ![Late delivery at DataCo Global: project cover](assets/cover.png)
 
